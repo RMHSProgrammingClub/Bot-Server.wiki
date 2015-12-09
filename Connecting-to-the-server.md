@@ -1,0 +1,2 @@
+To connect to the server a socket connection must be opened on port 2000 (_subject to change. Please see constants.rb for further information_)  
+After both clients have connected the server will send the string `START` to both clients to indicate that the match is beginning.
